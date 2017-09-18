@@ -23,7 +23,7 @@ usermod -aG docker current_user
 
 ## 获取基础镜像
 
-从DockerHub拖取go-ignite需要用到的SS服务端[基础镜像](https://hub.docker.com/r/timothyye/ssmu/tags/)，该镜像基于Alpine Linux打包了Go实现的SS服务端，大小为7MB左右：
+从DockerHub拖取go-ignite需要用到的SS服务端[基础镜像](https://hub.docker.com/r/timothyye/ssmu/tags/)，该镜像基于Alpine Linux打包了Go实现的SS服务端，大小为15MB左右：
 
 ```bash
 docker pull timothyye/ssmu:latest
