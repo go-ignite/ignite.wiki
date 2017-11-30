@@ -26,7 +26,7 @@ usermod -aG docker current_user
 从DockerHub拖取go-ignite需要用到的SS服务端[基础镜像](https://hub.docker.com/r/timothyye/ssmu/tags/)，该镜像基于Alpine Linux打包了Go实现的SS服务端，大小为15MB左右：
 
 ```bash
-docker pull timothyye/ssmu:latest
+docker pull timothyye/ss-go:latest
 ```
 
 获取完成之后，可用如下命令查看镜像是否拖取成功：
@@ -35,9 +35,9 @@ docker pull timothyye/ssmu:latest
 docker images
 ```
 
-## 安装MySQL Server
+## 数据库选择
 
-__注意：安装MySQL只适用于手动搭建方式，容器化方式会直接从容器中启动MySQL，因此不需要单独安装__
+go-ignite默认使用sqlite3作为数据存储，也可以通过修改配置文件的方式，使用MySQL数据库。
 
 ## 如何搭建go-ignite
 
