@@ -3,7 +3,7 @@
 ## go-ignite主要技术栈
 go-ignite主要由如下技术实现：
 
-* MySQL
+* SQLite3 / MySQL
 * Docker
 * Go
 * VueJS
