@@ -21,19 +21,9 @@ usermod -aG docker current_user
 
 添加完毕之后，用户重新登录即可生效，可用docker ps命令验证，如无错误，表示docker环境设置成功。
 
-## 获取基础镜像
+## 基础镜像依赖
 
-从DockerHub拖取go-ignite需要用到的SS服务端[基础镜像](https://hub.docker.com/r/timothyye/ssmu/tags/)，该镜像基于Alpine Linux打包了Go实现的SS服务端，大小为15MB左右：
-
-```bash
-docker pull timothyye/ss-go:latest
-```
-
-获取完成之后，可用如下命令查看镜像是否拖取成功：
-
-```bash
-docker images
-```
+从DockerHub拖取go-ignite需要用到的SS服务端[基础镜像](https://hub.docker.com/r/timothyye/ss-go/tags/)，该镜像基于Alpine Linux打包了Go实现的SS服务端，大小为15MB左右。实际运行时，go-ignite在初次创建容器时，自动从以上地址拖取镜像。
 
 ## 数据库选择
 
