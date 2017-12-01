@@ -29,9 +29,9 @@ usermod -aG docker current_user
 
 go-ignite默认使用sqlite3作为数据存储，也可以通过修改配置文件的方式，使用MySQL数据库。
 
-## 如何搭建go-ignite
+## 如何部署go-ignite
 
-预备好docker环境之后，下面就可以进入搭建go-ignite的具体环节了，go-ignite提供两种搭建的方案：
+预备好docker环境之后，下面就可以进入部署go-ignite的具体环节了，go-ignite提供两种部署方案：
 
-* [手动方式搭建](手动方式搭建)
-* [容器化方式搭建](容器化方式搭建)
+* [手动方式部署](手动方式部署)
+* [容器化方式部署](容器化方式部署)
