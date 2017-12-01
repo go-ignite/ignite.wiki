@@ -11,7 +11,7 @@ go-ignite主要由如下技术实现：
 
 ## 环境运行准备
 
-go-ignite大部分功能是基于容器实现的，所以，无论是以何种方式搭建go-ignite，需要预先安装Docker环境。关于docker的快速安装，建议使用[国内的加速镜像方式安装](https://get.daocloud.io/#install-docker)。
+go-ignite大部分功能是基于容器实现的，所以，无论是以何种方式搭建go-ignite，需要预先安装Docker环境。关于docker的快速安装，可以使用[一键安装的方式](https://get.daocloud.io/#install-docker)。
 
 安装好之后，需要为当前登录帐号设置直接操作docker的权限，也即将当前用户帐号加入docker用户组(current_user替换为当前用户名)：
 
