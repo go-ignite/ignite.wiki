@@ -9,6 +9,13 @@ go-ignite主要由如下技术实现：
 * VueJS
 * [Gin](https://github.com/gin-gonic/gin)
 
+## go-ignite项目组件介绍
+
+go-ignite分为两个项目：
+
+* ignite 用户面版，用于用户帐号激活与服务查看
+* ignite-admin 管理面版，用于邀请码批量生成与管理，以及用户流量查看与用户服务端容器管理
+
 ## 环境运行准备
 
 go-ignite大部分功能是基于容器实现的，所以，无论是以何种方式搭建go-ignite，需要预先安装Docker环境。关于docker的快速安装，可以使用[一键安装的方式](https://get.daocloud.io/#install-docker)。
