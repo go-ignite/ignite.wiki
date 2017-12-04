@@ -49,3 +49,7 @@ go-ignite默认使用sqlite3作为数据存储，也可以通过修改配置文�
 * [手动方式部署](手动方式部署)
 * [容器化方式部署](容器化方式部署)
 * [进阶设置](进阶设置)
+
+## Telegram交流群
+
+[点击加入](https://t.me/joinchat/FuddvBLqni3u5wJmNwnc0w)
