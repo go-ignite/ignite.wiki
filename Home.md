@@ -1,5 +1,8 @@
 # ignite中文安装指南
 
+## go-ignite项目介绍
+go-ignite是一个基于Docker实现，由Golang开发的多账户SS管理面板。对用户来说，SS服务被隔离在单独的容器中，安全高效，一键创建服务，简单方便。对管理员，提供后台管理页面，能够快捷的管理用户服务，重置流量等。
+
 ## go-ignite主要技术栈
 go-ignite主要由如下技术实现：
 
@@ -9,7 +12,7 @@ go-ignite主要由如下技术实现：
 * VueJS
 * [Gin](https://github.com/gin-gonic/gin)
 
-## go-ignite项目组件介绍
+## go-ignite项目组件
 
 go-ignite分为两个项目：
 
