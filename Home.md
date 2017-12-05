@@ -16,8 +16,8 @@ go-ignite主要由如下技术实现：
 
 go-ignite分为两个项目：
 
-* ignite 用户面版，用于用户帐号激活与服务查看
-* ignite-admin 管理面版，用于邀请码批量生成与管理，以及用户流量查看与用户服务端容器管理
+* [ignite](https://github.com/go-ignite/ignite) 用户面版，用于用户帐号激活与服务查看
+* [ignite-admin](https://github.com/go-ignite/ignite-admin) 管理面版，用于邀请码批量生成与管理，以及用户流量查看与用户服务端容器管理
 
 ## 环境运行准备
 
